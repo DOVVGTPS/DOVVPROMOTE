@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>DOVV PROMOTE</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(270deg, #ff0000, #0000ff);
+      background-size: 400% 400%;
+      animation: gradientMove 12s ease infinite;
+      color: #fff;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    @keyframes gradientMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* Rain effect */
+    .rain {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      pointer-events: none;
+      background-image: url('https://i.ibb.co/5cZqGQn/rain.gif');
+      background-size: cover;
+      opacity: 0.2;
+      z-index: 1;
+    }
+
+    /* Logo */
+    .logo {
+      font-size: 40px;
+      font-weight: bold;
+      margin-top: 30px;
+      color: #fff;
+      text-shadow: 0 0 10px #0ff, 0 0 20px #0ff, 0 0 40px #0ff;
+      position: relative;
+      z-index: 2;
+    }
+    .subtitle {
+      font-size: 28px;
+      margin-bottom: 20px;
+      color: #0ff;
+      text-shadow: 0 0 10px #0ff, 0 0 30px #0ff;
+      position: relative;
+      z-index: 2;
+    }
+
+    /* Section title rainbow */
+    .rainbow-text {
+      font-size: 26px;
+      font-weight: bold;
+      background: linear-gradient(90deg, red, orange, yellow, lime, cyan, blue, violet);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: rainbow 5s linear infinite;
+      position: relative;
+      z-index: 2;
+    }
+    @keyframes rainbow {
+      0% { background-position: 0%; }
+      100% { background-position: 200%; }
+    }
+
+    .form-box {
+      background: rgba(0, 0, 0, 0.5);
+      padding: 20px;
+      border-radius: 15px;
+      width: 90%;
+      max-width: 500px;
+      margin: 20px auto;
+      box-shadow: 0 0 20px #000;
+      position: relative;
+      z-index: 2;
+    }
+
+    input[type="text"] {
+      width: 90%;
+      padding: 10px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      text-align: center;
+    }
+
+    .options {
+      text-align: left;
+      margin: 15px 0;
+    }
+
+    .order-box {
+      margin-top: 20px;
+      background: rgba(0, 0, 0, 0.6);
+      padding: 15px;
+      border-radius: 10px;
+      white-space: pre-line;
+      text-align: left;
+      font-size: 14px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin: 10px;
+      padding: 12px 25px;
+      font-size: 18px;
+      font-weight: bold;
+      border-radius: 10px;
+      cursor: pointer;
+      border: none;
+      transition: 0.2s;
+      position: relative;
+      z-index: 2;
+      animation: pulse 2s infinite;
+    }
+
+    /* Neon button colors */
+    .btn-green {
+      background: #0f0;
+      color: #000;
+      box-shadow: 0 0 15px #0f0, 0 0 30px #0f0;
+    }
+    .btn-purple {
+      background: #c0f;
+      color: #fff;
+      box-shadow: 0 0 15px #c0f, 0 0 30px #c0f;
+    }
+    .btn-blue {
+      background: #00f;
+      color: #fff;
+      box-shadow: 0 0 15px #00f, 0 0 30px #00f;
+    }
+    .btn-red {
+      background: #f00;
+      color: #fff;
+      box-shadow: 0 0 15px #f00, 0 0 30px #f00;
+    }
+
+    /* Neon pulse */
+    @keyframes pulse {
+      0% { box-shadow: 0 0 10px currentColor, 0 0 20px currentColor; }
+      50% { box-shadow: 0 0 25px currentColor, 0 0 50px currentColor; }
+      100% { box-shadow: 0 0 10px currentColor, 0 0 20px currentColor; }
+    }
+
+    /* Shake + zoom */
+    @keyframes shakeZoom {
+      0% { transform: translate(0, 0) scale(1); }
+      20% { transform: translate(-3px, 0) scale(1.05); }
+      40% { transform: translate(3px, 0) scale(1.05); }
+      60% { transform: translate(-3px, 0) scale(1.05); }
+      80% { transform: translate(3px, 0) scale(1.05); }
+      100% { transform: translate(0, 0) scale(1); }
+    }
+
+    /* Animasi shake tiap 5 detik */
+    .btn {
+      animation: pulse 2s infinite, shakeZoom 0.6s infinite;
+      animation-delay: 0s, 5s;
+      animation-iteration-count: infinite, infinite;
+    }
+
+    /* ORDER & GROUP lebih cepat */
+    .btn-green, .btn-blue {
+      animation: pulse 2s infinite, shakeZoom 0.4s infinite;
+      animation-delay: 0s, 5s;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="rain"></div>
+
+  <div class="logo">DOVV PROMOTE</div>
+  <div class="subtitle">DOVV GTPS</div>
+
+  <h2 class="rainbow-text">BUY PROMOTE</h2>
+
+  <div class="form-box">
+    <h3>YOUR NAME GTPS</h3>
+    <input type="text" id="gtpsName" placeholder="Masukkan nama GTPS kamu">
+
+    <h3>SELECT PLAN</h3>
+    <div class="options">
+      <label><input type="checkbox" name="plan" value="NORMAL SKIP : 5.000 IDR"> NORMAL SKIP : 5.000 IDR</label><br>
+      <label><input type="checkbox" name="plan" value="SKIP : 10.000 IDR"> SKIP : 10.000 IDR</label><br>
+      <label><input type="checkbox" name="plan" value="MSKIP : 15.000 IDR"> MSKIP : 15.000 IDR</label><br>
+      <label><input type="checkbox" name="plan" value="USKIP : 20.000 IDR"> USKIP : 20.000 IDR</label><br>
+      <label><input type="checkbox" name="plan" value="LSKIP : 25.000 IDR"> LSKIP : 25.000 IDR</label><br>
+      <label><input type="checkbox" name="plan" value="SKIPALL+ : 30.000 IDR"> SKIPALL+ : 30.000 IDR</label><br>
+      <label><input type="checkbox" name="plan" value="SKIPALL++ : 35.000 IDR"> SKIPALL++ : 35.000 IDR</label>
+    </div>
+
+    <h3>PEMBAYARAN</h3>
+    <div class="options">
+      <label><input type="checkbox" name="pay" value="DANA"> DANA</label><br>
+      <label><input type="checkbox" name="pay" value="OVO"> OVO</label><br>
+      <label><input type="checkbox" name="pay" value="GOPAY"> GOPAY</label><br>
+      <label><input type="checkbox" name="pay" value="QRIS (ALL PAYMENT)"> QRIS (ALL PAYMENT)</label>
+    </div>
+
+    <div class="order-box" id="orderBox">
+📝 ORDER PROMOTE GTPS MIN
+📛 NAMA GTPS  : 
+📦 PLAN       : 
+💰 PEMBAYARAN : 
+📨 FAST RESS YA MIN DOVV
+JANGAN LUPA SCREEN SHOT YAHH
+    </div>
+
+    <button class="btn btn-green" onclick="generateOrder()">ORDER</button>
+    <button class="btn btn-purple" onclick="sendWhatsapp()">KIRIM KE WHATSAPP</button>
+    <br>
+    <a href="https://chat.whatsapp.com/HVRAdyfnezw29U3s0PG1A4mode=ems_copy_t" target="_blank">
+      <button class="btn btn-blue">GROUB FREE ROLE</button>
+    </a>
+    <a href="https://www.youtube.com/@DOVVGTPS" target="_blank">
+      <button class="btn btn-red">YOUTUBE CHANNEL</button>
+    </a>
+  </div>
+
+  <script>
+    function generateOrder() {
+      const name = document.getElementById("gtpsName").value;
+      const plans = Array.from(document.querySelectorAll("input[name='plan']:checked")).map(el => el.value).join(", ");
+      const pays = Array.from(document.querySelectorAll("input[name='pay']:checked")).map(el => el.value).join(", ");
+
+      const orderText = `📝 ORDER PROMOTE GTPS MIN
+📛 NAMA GTPS  : ${name}
+📦 PLAN       : ${plans}
+💰 PEMBAYARAN : ${pays}
+📨 FAST RESS YA MIN DOVV
+JANGAN LUPA SCREEN SHOT YAHH`;
+
+      document.getElementById("orderBox").innerText = orderText;
+    }
+
+    function sendWhatsapp() {
+      const order = document.getElementById("orderBox").innerText;
+      const phone = "6281215839971"; // nomor WhatsApp
+      const url = `https://wa.me/${phone}?text=${encodeURIComponent(order)}`;
+      window.open(url, "_blank");
+    }
+  </script>
+
+</body>
+</html>
